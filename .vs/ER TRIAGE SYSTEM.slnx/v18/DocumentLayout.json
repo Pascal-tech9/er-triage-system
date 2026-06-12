@@ -1,0 +1,179 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|c:\\users\\windows\\source\\repos\\er triage system\\er triage system\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|solutionrelative:er triage system\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|c:\\users\\windows\\source\\repos\\er triage system\\er triage system\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|solutionrelative:er triage system\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|c:\\users\\windows\\source\\repos\\er triage system\\er triage system\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|solutionrelative:er triage system\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|c:\\users\\windows\\source\\repos\\er triage system\\er triage system\\my project\\triagecalculator.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|solutionrelative:er triage system\\my project\\triagecalculator.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|c:\\users\\windows\\source\\repos\\er triage system\\er triage system\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|solutionrelative:er triage system\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|c:\\users\\windows\\source\\repos\\er triage system\\er triage system\\er triage system.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|solutionrelative:er triage system\\er triage system.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|c:\\users\\windows\\source\\repos\\er triage system\\er triage system\\my project\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|solutionrelative:er triage system\\my project\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|c:\\users\\windows\\source\\repos\\er triage system\\er triage system\\my project\\patient.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|solutionrelative:er triage system\\my project\\patient.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|c:\\users\\windows\\source\\repos\\er triage system\\er triage system\\my project\\vitalsign.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E4F2E4E3-1D46-B198-C2FF-787968B72324}|ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj|solutionrelative:er triage system\\my project\\vitalsign.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\Form1.Designer.vb",
+              "RelativeDocumentMoniker": "ER TRIAGE SYSTEM\\Form1.Designer.vb",
+              "ToolTip": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\Form1.Designer.vb",
+              "RelativeToolTip": "ER TRIAGE SYSTEM\\Form1.Designer.vb",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-10T15:20:57.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\Form1.resx",
+              "RelativeDocumentMoniker": "ER TRIAGE SYSTEM\\Form1.resx",
+              "ToolTip": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\Form1.resx",
+              "RelativeToolTip": "ER TRIAGE SYSTEM\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-10T15:20:56.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TriageCalculator.vb",
+              "DocumentMoniker": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\My Project\\TriageCalculator.vb",
+              "RelativeDocumentMoniker": "ER TRIAGE SYSTEM\\My Project\\TriageCalculator.vb",
+              "ToolTip": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\My Project\\TriageCalculator.vb",
+              "RelativeToolTip": "ER TRIAGE SYSTEM\\My Project\\TriageCalculator.vb",
+              "ViewState": "AgIAAAIAAAAAAMC25O06wB4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-09T10:29:38.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\Form1.vb",
+              "RelativeDocumentMoniker": "ER TRIAGE SYSTEM\\Form1.vb",
+              "ToolTip": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\Form1.vb",
+              "RelativeToolTip": "ER TRIAGE SYSTEM\\Form1.vb",
+              "ViewState": "AgIAADcBAAAAAAAAAAAgwEQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-08T12:07:59.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ER TRIAGE SYSTEM.vbproj",
+              "DocumentMoniker": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj",
+              "RelativeDocumentMoniker": "ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj",
+              "ToolTip": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj",
+              "RelativeToolTip": "ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM.vbproj",
+              "ViewState": "AgIAAC4AAAAAlGjgFgEswDIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2026-01-08T07:55:26.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\Form1.vb",
+              "RelativeDocumentMoniker": "ER TRIAGE SYSTEM\\Form1.vb",
+              "ToolTip": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\Form1.vb [Design]",
+              "RelativeToolTip": "ER TRIAGE SYSTEM\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-07T08:34:40.114Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\My Project\\Class1.vb",
+              "RelativeDocumentMoniker": "ER TRIAGE SYSTEM\\My Project\\Class1.vb",
+              "ToolTip": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\My Project\\Class1.vb",
+              "RelativeToolTip": "ER TRIAGE SYSTEM\\My Project\\Class1.vb",
+              "ViewState": "AgIAAGYAAAAAAIDSX8UwwAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-10T05:46:23.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Patient.vb",
+              "DocumentMoniker": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\My Project\\Patient.vb",
+              "RelativeDocumentMoniker": "ER TRIAGE SYSTEM\\My Project\\Patient.vb",
+              "ToolTip": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\My Project\\Patient.vb",
+              "RelativeToolTip": "ER TRIAGE SYSTEM\\My Project\\Patient.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-08T08:03:37.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VitalSign.vb",
+              "DocumentMoniker": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\My Project\\VitalSign.vb",
+              "RelativeDocumentMoniker": "ER TRIAGE SYSTEM\\My Project\\VitalSign.vb",
+              "ToolTip": "C:\\Users\\Windows\\source\\repos\\ER TRIAGE SYSTEM\\ER TRIAGE SYSTEM\\My Project\\VitalSign.vb",
+              "RelativeToolTip": "ER TRIAGE SYSTEM\\My Project\\VitalSign.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-09T08:40:44.691Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
